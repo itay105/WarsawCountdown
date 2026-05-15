@@ -1,0 +1,59 @@
+Create a very simple modern single-page website countdown timer.
+
+Requirements:
+- Pure HTML, CSS and JavaScript only.
+- No frameworks.
+- No backend.
+- Everything should work by simply opening `index.html`.
+- The website should show a live countdown from the current time until:
+  June 15, 2026 at 11:50 AM in Tel Aviv time zone (`Asia/Jerusalem`).
+- The countdown must include:
+  - Days
+  - Hours
+  - Minutes
+  - Seconds
+- The timer must update every second.
+- The countdown must correctly handle timezone differences using the browser's JavaScript Date APIs.
+- If the target time has passed, show:
+  "The countdown has ended".
+
+Design requirements:
+- Dark modern background
+- Large centered countdown
+- Minimal slick UI
+- Responsive for mobile and desktop
+- Smooth subtle animations
+- Use modern typography
+- Add a subtle glow effect around the timer
+- Add a small subtitle below the timer:
+  "Target: 15/06/2026 11:50 AM TLV Time"
+
+Project structure:
+- index.html
+- style.css
+- script.js
+- README.md
+
+GitHub Pages requirements:
+- The project must be fully compatible with GitHub Pages.
+- No server-side code.
+- No build step.
+- All paths must be relative.
+- The site should work directly after pushing to a GitHub repository and enabling GitHub Pages.
+- Add a README.md explaining:
+  - How to upload the project to GitHub
+  - How to enable GitHub Pages
+  - How to access the deployed site
+- Include the exact Git commands required:
+  - git init
+  - git add .
+  - git commit
+  - git branch -M main
+  - git remote add origin ...
+  - git push -u origin main
+
+Implementation requirements:
+- Keep the code clean and beginner-readable.
+- Do not use external dependencies or CDNs.
+- Generate the full contents of all files.
+- Add comments explaining the important JavaScript logic.

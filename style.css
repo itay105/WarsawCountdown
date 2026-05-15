@@ -1,0 +1,127 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, "Segoe UI", sans-serif;
+  background-color: #060815;
+  color: #f5f7ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top, rgba(88, 139, 255, 0.18), transparent 28%),
+    radial-gradient(circle at bottom left, rgba(89, 232, 194, 0.12), transparent 24%),
+    #05080f;
+}
+
+.page-shell {
+  width: min(92vw, 880px);
+  padding: 32px 24px;
+}
+
+.countdown-card {
+  width: 100%;
+  padding: 34px 32px;
+  border-radius: 28px;
+  background: rgba(9, 14, 28, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.24);
+  backdrop-filter: blur(14px);
+}
+
+.countdown-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.countdown-header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 3rem);
+  letter-spacing: -0.05em;
+}
+
+.subtitle {
+  margin: 12px auto 0;
+  color: #9fb4dc;
+  font-size: 0.96rem;
+}
+
+.timer {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(100px, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+.time-piece {
+  background: linear-gradient(180deg, rgba(14, 23, 49, 0.95), rgba(11, 16, 32, 0.92));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  padding: 24px 16px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.time-piece::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top, rgba(106, 202, 255, 0.16), transparent 42%);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.time-value,
+.time-label {
+  position: relative;
+}
+
+.time-value {
+  display: block;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: #eef4ff;
+}
+
+.time-label {
+  margin-top: 10px;
+  display: block;
+  font-size: 0.9rem;
+  color: #98a8c9;
+}
+
+.end-message {
+  margin: 24px auto 0;
+  text-align: center;
+  color: #8dd8d8;
+  font-size: 1.05rem;
+  min-height: 1.4em;
+}
+
+@media (max-width: 640px) {
+  .countdown-card {
+    padding: 26px 20px;
+  }
+
+  .timer {
+    grid-template-columns: repeat(2, minmax(100px, 1fr));
+    gap: 14px;
+  }
+}
+
+@media (max-width: 420px) {
+  .time-piece {
+    padding: 20px 14px;
+  }
+
+  .time-value {
+    font-size: 2.1rem;
+  }
+}
